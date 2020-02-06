@@ -1,4 +1,10 @@
-After you run factorio-benchmark-helper once, a folder will be created in your data directory (ex: /home/alice/.local/share/factorio-benchmark-helper or C:\Users\Alice\AppData\Roaming\factorio-benchmark-helper).
+After you run factorio-benchmark-helper once, a folder will be created in your data directory 
+
+`/home/alice/.local/share/factorio-benchmark-helper`
+
+or
+
+`C:\Users\Alice\AppData\Roaming\factorio-benchmark-helper`
 
 This folder will at various stages contain the following files/folders:
 

@@ -20,6 +20,8 @@ The benchmark set format contains the following fields:
 * ticks - How many ticks should each run of all these maps be peformed
 * runs - How many times should each map be ran.
 
+When you run a benchmark set, the mods and maps present in this set will be sourced. Mods will be fetched from the mod portal using your service-username and service-token present in your Factorio folder. Maps will be downloaded from the download link defined with them, or copied from your saves folder if there is a file with the same name and hash.
+
 ### Meta sets
 Meta sets are a list of strings that will recursively populate child meta and benchmark sets for a resultant collection of benchmark sets. You might want to use a meta set if you have two groups of mods you want to benchmark with the same set of maps.
 

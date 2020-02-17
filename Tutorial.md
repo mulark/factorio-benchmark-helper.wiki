@@ -107,3 +107,8 @@ which would pull in the members of test-123 recursively to another-test. If all 
 ./factorio-benchmark-helper --meta another-test
 ```
 would result in running variants 1, 2, 3, and 5.
+
+# Staging local benchmark procedures for upstream inclusion
+If you've created a benchmark of particular noteworthiness, you may want to contribute it back to the master.json file.
+
+For that purpose, you can perform a --commit on a locally stored procedure to copy it to the master.json file. This will correctly install the JSON so it can be submitted to the repository in a pull request. In the future this will also perform some validations like checking that the download link is populated, since the maps need to be world downloadable to be considered for inclusion.

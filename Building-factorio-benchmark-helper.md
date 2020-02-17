@@ -4,6 +4,10 @@ Clone the repository
 ```
 git clone https://github.com/mulark/factorio-benchmark-helper.git && cd factorio-benchmark-helper
 ```
+Update the submodules
+```
+git submodule update --init --remote
+```
 
 Optionally install 7z to allow factorio-benchmark-helper to remove the preview image from saves (saves a few bytes per save file)
 

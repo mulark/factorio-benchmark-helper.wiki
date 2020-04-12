@@ -24,7 +24,7 @@ Current methods for easy extraction haven't yet been built, but the script found
 
 In order to create a benchmark, you must run a command as follows
 ```
-./factorio-benchmark-helper --create-benchmark <NAME> --ticks <NUM_TICKS> --runs <NUM_RUNS>\
+./factorio-benchmark-helper --create-benchmark <NAME> --ticks <NUM_TICKS> --runs <NUM_RUNS>
 
 --folder <PATH_TO_SAVES_TO_BE_INCLUDED> --mods [COMMA_SEPARATED_LIST_OF_MODS_OPTIONAL]
 ```

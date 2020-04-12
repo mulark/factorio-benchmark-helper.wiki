@@ -31,7 +31,7 @@ In order to create a benchmark, you must run a command as follows
 
 If valid, this will produce a JSON representation of the benchmark. For example, the command:
 ```
-./factorio-benchmark-helper --create-benchmark "An example benchmark" --ticks 260 --runs 100 \
+./factorio-benchmark-helper --create-benchmark "An example benchmark" --ticks 260 --runs 100 
 
 --folder some_folder/ --mods region-cloner,creative-world-plus
 ```
